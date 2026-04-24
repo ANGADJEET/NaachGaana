@@ -1,0 +1,24 @@
+\contentsline {section}{\numberline {1}COLD OPEN --- ``The Mirror Test''}{4}{section.1}%
+\contentsline {section}{\numberline {2}ACT 1 --- ``There Is No Backstage''}{6}{section.2}%
+\contentsline {subsection}{\numberline {2.1}The Three Pillars}{6}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Media as the Director}{6}{subsection.2.2}%
+\contentsline {section}{\numberline {3}ACT 2 --- ``The Male Script: Turing, Brando, Bowie''}{8}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Alan Turing --- The Man Who Invented Imitation and Was Destroyed For Not Imitating}{8}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Marlon Brando --- The Man Who Made Vulnerability Masculine}{9}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}David Bowie --- The Man Who Played Characters Who Played Gender}{11}{subsection.3.3}%
+\contentsline {section}{\numberline {4}ACT 3 --- ``The Female Script: Serena, Diana, RuPaul''}{13}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Serena Williams --- The Body That Broke the Feminine Script}{13}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Princess Diana --- The Woman Who Broke the Royal Script on Camera}{14}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}RuPaul --- ``We're All Born Naked and the Rest Is Drag''}{15}{subsection.4.3}%
+\contentsline {section}{\numberline {5}ACT 4 --- ``The Desi Script: Bollywood, Burkhas, \& Beyond''}{17}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Bollywood's Masculine Script --- From Angry Young Man to \textit {Animal}}{17}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Breaking the Feminine Script --- \textit {Fire} \& \textit {Lipstick Under My Burkha}}{18}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Beyond the Binary --- India's Hijra Community \& the NALSA Judgment}{19}{subsection.5.3}%
+\contentsline {section}{\numberline {6}ACT 5 --- ``Who Writes the Script Now?''}{21}{section.6}%
+\contentsline {subsection}{\numberline {6.1}The Roundtable --- Bringing It All Together}{21}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Closing --- ``The Mirror Test (Reprise)''}{23}{subsection.6.2}%
+\contentsline {section}{\numberline {7}Appendix A: Complete Clip Guide with Links}{24}{section.7}%
+\contentsline {section}{\numberline {8}Appendix B: Academic References \& Key Readings}{25}{section.8}%
+\contentsline {section}{\numberline {9}Appendix C: Timing Breakdown}{26}{section.9}%
+\contentsline {section}{\numberline {10}Appendix D: Speaker Distribution}{26}{section.10}%
+\contentsline {section}{\numberline {11}Appendix E: Production Notes}{26}{section.11}%

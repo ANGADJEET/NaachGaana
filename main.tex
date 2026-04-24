@@ -1,0 +1,109 @@
+% ============================================================================
+% SCRIPTED SELVES: HOW MEDIA FORCES GENDERED PERFORMANCES
+% A Vlog Script for Gender & Media Course
+% ============================================================================
+\documentclass[12pt, a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{fontspec}
+\usepackage{titlesec}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+
+% --- Color Palette ---
+\definecolor{speaker1}{HTML}{2E86AB}   % Boy 1 - The Theorist
+\definecolor{speaker2}{HTML}{A23B72}   % Girl 1 - The Critic
+\definecolor{speaker3}{HTML}{F18F01}   % Boy 2 - The Historian
+\definecolor{speaker4}{HTML}{2D936C}   % Girl 2 - The Provocateur
+\definecolor{clip}{HTML}{8B0000}       % Clip cues
+\definecolor{direction}{HTML}{555555}  % Stage directions
+\definecolor{accent}{HTML}{6C3483}     % Academic terms
+
+% --- Speaker Boxes ---
+\newtcolorbox{speakerA}[1][]{colback=speaker1!5, colframe=speaker1, 
+  fonttitle=\bfseries, title={ANGAD (Boy 1 -- The Theorist)}, #1}
+\newtcolorbox{speakerB}[1][]{colback=speaker2!5, colframe=speaker2, 
+  fonttitle=\bfseries, title={SHREYASHI (Girl 1 -- The Critic)}, #1}
+\newtcolorbox{speakerC}[1][]{colback=speaker3!5, colframe=speaker3, 
+  fonttitle=\bfseries, title={ANIKET (Boy 2 -- The Historian)}, #1}
+\newtcolorbox{speakerD}[1][]{colback=speaker4!5, colframe=speaker4, 
+  fonttitle=\bfseries, title={AASTHA (Girl 2 -- The Provocateur)}, #1}
+
+\newtcolorbox{clipbox}[1][]{colback=clip!5, colframe=clip, 
+  fonttitle=\bfseries, title={CLIP INSERT}, #1}
+\newtcolorbox{directionbox}[1][]{colback=direction!5, colframe=direction, 
+  fonttitle=\bfseries, title={DIRECTION}, #1}
+
+% --- Formatting ---
+\newcommand{\theory}[1]{\textcolor{accent}{\textbf{#1}}}
+\newcommand{\timing}[1]{\hfill\texttt{[\,#1\,]}}
+\newcommand{\clipsource}[1]{\textcolor{clip}{\scriptsize #1}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\textsc{Scripted Selves}}
+\fancyhead[R]{\textsc{Gender \& Media Vlog}}
+\fancyfoot[C]{\thepage}
+
+\title{\Huge\textbf{SCRIPTED SELVES}\\[0.3em]
+\Large How Media Forces Gendered Performances\\[0.2em]
+\large --- Complete Vlog Script ---}
+\author{Gender \& Media Course Project\\[0.5em]
+\small Cast: Angad $\cdot$ Shreyashi $\cdot$ Aniket $\cdot$ Aastha}
+\date{}
+
+\begin{document}
+\maketitle
+\tableofcontents
+\newpage
+
+% --- CHARACTER GUIDE ---
+\section*{Character \& Role Guide}
+
+\begin{longtable}{p{2.5cm} p{3cm} p{8cm}}
+\toprule
+\textbf{Speaker} & \textbf{Role} & \textbf{Viewpoint} \\
+\midrule
+\textcolor{speaker1}{\textbf{Angad}} (Boy 1) & The Theorist & 
+  Introduces \& explains academic frameworks (Butler, Goffman, Rich). 
+  Calm, analytical. The ``professor'' voice. \\[6pt]
+\textcolor{speaker2}{\textbf{Shreyashi}} (Girl 1) & The Critic & 
+  Challenges, complicates, adds feminist critique. Brings lived 
+  experience of being policed for femininity. Sharp, incisive. \\[6pt]
+\textcolor{speaker3}{\textbf{Aniket}} (Boy 2) & The Historian & 
+  Provides historical \& real-world case studies (Turing, Brando, Bowie). 
+  Storyteller energy. Makes theory tangible through people. \\[6pt]
+\textcolor{speaker4}{\textbf{Aastha}} (Girl 2) & The Provocateur & 
+  Indian context, contemporary media, social media critique. Bold, 
+  connects Western theory to desi reality. Drops the mic. \\
+\bottomrule
+\end{longtable}
+
+\vspace{1em}
+\noindent\textbf{Total Runtime:} $\sim$20 minutes\\
+\textbf{Format:} Cinematic video essay (AI-cloned voiceover + YouTube clips + stock footage + title cards)\\
+\textbf{Structure:} 5 Acts + Cold Open + Closing\\
+\textbf{Tone:} Video essay (Vox / Kurzgesagt style). Voiceovers intercut with film clips and B-roll.
+
+\newpage
+\input{part1_cold_open.tex}
+\newpage
+\input{part2_act1_theory.tex}
+\newpage
+\input{part3_act2_male_script.tex}
+\newpage
+\input{part4_act3_female_script.tex}
+\newpage
+\input{part5_act4_indian_context.tex}
+\newpage
+\input{part6_act5_synthesis.tex}
+\newpage
+\input{part7_clip_guide.tex}
+
+\end{document}

@@ -1,0 +1,279 @@
+VIDEO ESSAY PRODUCTION GUIDE — "SCRIPTED SELVES"
+==================================================
+Format: Cinematic video essay (voiceover + clips + title cards)
+Total Runtime: ~20 minutes
+
+STEP 1: VOICE GENERATION
+=========================
+Tool: ElevenLabs (https://elevenlabs.io) — free tier = 10,000 chars/month
+Alternative: PlayHT (https://play.ht) or Resemble.AI
+
+Process:
+1. Each teammate records a 30-60 second voice note (WhatsApp/voice recorder)
+   - Just have them read any paragraph naturally
+2. Upload to ElevenLabs → "Voice Lab" → "Instant Voice Clone"
+3. Paste text from voice_Angad.txt / voice_Shreyashi.txt / voice_Aniket.txt / voice_Aastha.txt
+4. Generate audio for each sectionThe user wants to include Alan Turing as a real-life example. This is BRILLIANT for the topic. Alan Turing is a perfect real-world case of:
+
+Scripted self — He was forced to perform heterosexuality (the masculine, straight, "normal" British scientist script) in a society that criminalized homosexuality
+Breaking character — His conviction in 1952 for "gross indecency" essentially forced his queerness into public view — he was outed by the state
+The cost of breaking the script — Chemical castration (forced hormonal treatment), loss of his security clearance, and ultimately his death in 1954
+Media's role — How the media and state apparatus policed his gendered/sexual performance
+
+This connects perfectly to Butler's framework:
+
+The "compulsory heterosexuality" that Turing was forced to perform
+The institutional violence Butler describes when the script is broken
+The state as the ultimate enforcer of gendered scripts
+
+There's also the Imitation Game (2014) film with Benedict Cumberbatch — there are clips available on YouTube. The interrogation scene, the prosecution scene.
+Also, Turing's own theoretical work on the Turing Test (can a machine imitate a human so perfectly that you can't tell the difference?) has a stunning parallel to Butler's gender performativity — Turing literally asked: if a performance is indistinguishable from the real thing, what is "real"? This is EXACTLY Butler's point about gender.
+This is a killer academic insight that would genuinely impress a Stanford professor.
+Let me search for Imitation Game clips on YouTube.
+5. Export as MP3 files
+
+If free tier runs out: split across 2-3 free accounts or use PlayHT as backup.
+The user wants to include Alan Turing as a real-life example. This is BRILLIANT for the topic. Alan Turing is a perfect real-world case of:
+
+Scripted self — He was forced to perform heterosexuality (the masculine, straight, "normal" British scientist script) in a society that criminalized homosexuality
+Breaking character — His conviction in 1952 for "gross indecency" essentially forced his queerness into public view — he was outed by the state
+The cost of breaking the script — Chemical castration (forced hormonal treatment), loss of his security clearance, and ultimately his death in 1954
+Media's role — How the media and state apparatus policed his gendered/sexual performance
+
+This connects perfectly to Butler's framework:
+
+The "compulsory heterosexuality" that Turing was forced to perform
+The institutional violence Butler describes when the script is broken
+The state as the ultimate enforcer of gendered scripts
+
+There's also the Imitation Game (2014) film with Benedict Cumberbatch — there are clips available on YouTube. The interrogation scene, the prosecution scene.
+Also, Turing's own theoretical work on the Turing Test (can a machine imitate a human so perfectly that you can't tell the difference?) has a stunning parallel to Butler's gender performativity — Turing literally asked: if a performance is indistinguishable from the real thing, what is "real"? This is EXACTLY Butler's point about gender.
+This is a killer academic insight that would genuinely impress a Stanford professor.
+Let me search for Imitation Game clips on YouTube.
+
+STEP 2: VIDEO TIMELINE (What to show + when)
+=============================================
+
+[0:00 - 0:15] MIRROR VISUAL
+  VISUAL: Stock footage of mirrors/reflections (search Pexels.com "mirror reflection")
+  AUDIO: Ambient synth music, soft
+  NO VOICE YET
+
+[0:15 - 0:50] BUTLER CLIP
+  VISUAL: Judith Butler Big Think video
+  SOURCE: https://www.youtube.com/watch?v=Bo7o2LYATDc
+  TIMESTAMP: 7:06 to 7:42
+  AUDIO: Butler's actual voice from the clip
+
+[0:50 - 1:30] COLD OPEN VOICEOVERS
+  VISUAL: Slow B-roll montage — people walking in cities, getting dressed, looking in mirrors
+  SOURCE: Pexels.com free stock video — search "getting ready morning routine"
+  AUDIO: Angad → Shreyashi → Aniket → Aastha (in order from their voice files)
+
+[1:30] TITLE CARD
+  VISUAL: title_card_main.png (already in assets/ folder)
+  DURATION: 3 seconds
+  AUDIO: Music hit, dramatic
+
+--- ACT 1: THEORY (1:30 - 5:00) ---
+
+[1:33 - 3:00] THREE PILLARS
+  VISUAL: Text overlays with theorist names + dates as Angad speaks.
+    - Show book covers: "Presentation of Self" / "Gender Trouble" / "Compulsory Heterosexuality"
+    - Search YouTube: "Judith Butler gender performativity explained" for supplementary clips
+  AUDIO: Angad's voiceover
+
+[3:00 - 3:30] SCRIPT IS COMPULSORY
+  VISUAL: Stock footage of hospital nursery, pink/blue items, baby gender reveal
+  SOURCE: Pexels "baby hospital" or "gender reveal"
+  AUDIO: Shreyashi's voiceover
+
+[3:30 - 5:00] MEDIA AS DIRECTOR
+  VISUAL: Quick montage — rom-com wedding scenes, action hero explosions, Instagram feeds
+  SOURCE: Screen-record 2-3 second clips from popular movies
+  AUDIO: Aastha → Aniket voiceovers
+
+--- ACT 2: MALE SCRIPT (5:00 - 10:30) ---
+
+[5:00] TITLE CARD
+  VISUAL: title_card_act2.png
+  DURATION: 2.5 seconds
+
+[5:03 - 6:00] TURING STORY
+  VISUAL: Historical photos of Alan Turing, Enigma machine, Bletchley Park
+  SOURCE: Search YouTube "Alan Turing documentary" — use B-roll footage
+  AUDIO: Aniket's voiceover (TURING STORY section)
+
+[6:00 - 6:45] IMITATION GAME CLIP
+  VISUAL: The Imitation Game (2014) — interrogation scene
+  SEARCH: "Imitation Game Alan Turing interrogated Detective Nock" on YouTube
+  USE: 30-40 seconds of the interrogation
+  AUDIO: Film audio (not voiceover)
+
+[6:45 - 7:30] TURING ANALYSIS
+  VISUAL: Mix of Imitation Game stills + historical photos + text overlay of key terms
+  AUDIO: Shreyashi → Angad voiceovers (their TURING sections)
+
+[7:30 - 8:15] BRANDO — STELLA SCENE
+  VISUAL: A Streetcar Named Desire (1951) — "STELLA!" scene
+  SEARCH: "Marlon Brando Streetcar Named Desire STELLA scene" on YouTube
+  USE: 25-30 seconds
+  AUDIO: Film audio first, then Aniket's voiceover introduces, then film plays
+
+[8:15 - 8:45] BRANDO — CONTENDER SCENE
+  VISUAL: On the Waterfront (1954) — "I coulda been a contender"
+  SEARCH: "On the Waterfront I coulda been a contender" on YouTube
+  USE: 30 seconds
+  AUDIO: Film audio
+
+[8:45 - 9:00] BRANDO ANALYSIS
+  VISUAL: Brando photos — on set, off set, Oscar refusal
+  AUDIO: Shreyashi → Angad voiceovers (BRANDO sections)
+
+[9:00 - 9:25] BOWIE — STARMAN CLIP
+  VISUAL: David Bowie "Starman" Top of the Pops 1972
+  SEARCH: "David Bowie Starman Top of the Pops 1972" on YouTube
+  USE: 20-25 seconds — the arm-drape moment
+  AUDIO: Original performance audio
+
+[9:25 - 9:50] BOWIE — CBC INTERVIEW
+  SEARCH: "David Bowie CBC Archives interview 1977 Ziggy Stardust"
+  USE: 15-20 seconds
+  AUDIO: Interview audio
+
+[9:50 - 10:30] BOWIE ANALYSIS
+  VISUAL: Montage of Bowie's different personas (Ziggy, Aladdin Sane, Thin White Duke)
+  AUDIO: Aastha → Aniket → Shreyashi voiceovers (BOWIE sections)
+
+--- ACT 3: FEMALE SCRIPT (10:30 - 14:30) ---
+
+[10:30] TITLE CARD
+  VISUAL: title_card_act3.png
+  DURATION: 2.5 seconds
+
+[10:33 - 11:00] SERENA INTRO
+  VISUAL: Serena Williams highlight reel — powerful shots, celebrations
+  SOURCE: YouTube "Serena Williams greatest moments" — use 2-3 sec clips
+  AUDIO: Shreyashi's voiceover (SERENA section)
+
+[11:00 - 11:25] SERENA CATSUIT CLIP
+  VISUAL: News coverage of catsuit ban
+  SEARCH: "Serena Williams catsuit banned French Open 2018" on YouTube
+  USE: 20-25 seconds of news footage
+  AUDIO: News clip audio
+
+[11:25 - 12:00] SERENA ANALYSIS
+  VISUAL: Side-by-side: Serena in catsuit vs. "approved" tennis outfits, news headlines
+  AUDIO: Aastha → Angad voiceovers (SERENA sections)
+
+[12:00 - 12:25] DIANA CLIP
+  VISUAL: Princess Diana 1995 Panorama interview
+  SEARCH: "Princess Diana Panorama interview 1995 three of us" on YouTube
+  USE: 25-30 seconds — "three of us in this marriage"
+  AUDIO: Diana's actual voice from interview
+
+[12:25 - 13:00] DIANA ANALYSIS
+  VISUAL: Diana montage — wedding, public appearances, alone moments
+  AUDIO: Aniket → Shreyashi voiceovers (DIANA sections)
+
+[13:00 - 13:10] RUPAUL CLIP
+  SEARCH: "RuPaul we're all born naked and the rest is drag" on YouTube
+  USE: 10-15 seconds
+  AUDIO: RuPaul's voice
+
+[13:10 - 14:30] RUPAUL ANALYSIS
+  VISUAL: Drag Race transformation montages, drag performers
+  AUDIO: Aastha → Angad → Shreyashi voiceovers (RUPAUL sections)
+
+--- ACT 4: DESI SCRIPT (14:30 - 18:00) ---
+
+[14:30] TITLE CARD
+  VISUAL: title_card_act4.png
+  DURATION: 2.5 seconds
+
+[14:33 - 15:30] BOLLYWOOD HISTORY
+  VISUAL: Clips montage — Amitabh in Deewar/Zanjeer, SRK in DDLJ
+  SEARCH: "Amitabh Bachchan angry young man" + "DDLJ train scene" on YouTube
+  USE: 2-3 sec clips each
+  AUDIO: Aastha → Aniket voiceovers
+
+[15:30 - 15:50] KABIR SINGH CLIP
+  SEARCH: "Kabir Singh Preeti slap scene" on YouTube
+  USE: 15-20 seconds
+  AUDIO: Film audio
+
+[15:50 - 16:30] KABIR SINGH + ANIMAL ANALYSIS
+  VISUAL: Film posters, box office numbers on screen, news headlines about controversy
+  AUDIO: Shreyashi's voiceover (BOLLYWOOD section)
+
+[16:30 - 17:00] LIPSTICK UNDER MY BURKHA
+  SEARCH: "Lipstick Under My Burkha official trailer" on YouTube
+  USE: 25-30 seconds of trailer
+  AUDIO: Trailer audio, then Aastha → Shreyashi voiceovers
+
+[17:00 - 17:15] FIRE ANALYSIS
+  VISUAL: Stills from Fire (1996), protest footage
+  AUDIO: Aastha → Angad voiceovers (FIRE sections)
+
+[17:15 - 18:00] HIJRA + NALSA
+  VISUAL: Historical art depicting hijra community, NALSA judgment text on screen
+  SOURCE: Search "Indian hijra historical art" for images
+  AUDIO: Aastha's voiceover (HIJRA section) — this is powerful, let it breathe
+
+--- ACT 5: SYNTHESIS (18:00 - 20:30) ---
+
+[18:00] TITLE CARD
+  VISUAL: title_card_act5.png
+  DURATION: 2.5 seconds
+
+[18:03 - 19:00] ROUNDTABLE SYNTHESIS
+  VISUAL: Montage of ALL previous clips — 1-2 sec flash of each figure as they're named
+  AUDIO: Angad's voiceover (SYNTHESIS), then Shreyashi (SYNTHESIS)
+
+[19:00 - 19:30] HOPE
+  VISUAL: Positive imagery — pride parades, Turing pardon headline, Bowie tributes, NALSA
+  AUDIO: Aniket's voiceover (HOPE section)
+
+[19:30 - 20:15] MIC DROP CLOSING
+  VISUAL: Slow, contemplative footage. Maybe a mirror again. Fade gradually.
+  AUDIO: Aastha's voiceover (CLOSING) — deliver this slowly, with weight
+
+[20:15 - 20:30] END CARD
+  VISUAL: Black screen, then Butler quote in white text:
+    "Gender is not something one is, it is something one does."
+    — Judith Butler, Gender Trouble (1990)
+  Then: "SCRIPTED SELVES" / "We are all performing. The rest is drag."
+  AUDIO: Ambient music fading out
+
+
+STEP 3: EDITING
+================
+Tool: CapCut (free, desktop version: capcut.com)
+
+Timeline structure:
+  - Audio track 1: Music (low, ambient — YouTube Audio Library, search "ambient documentary")
+  - Audio track 2: Voiceover (the generated voices)
+  - Audio track 3: Film clip audio (only when clips play)
+  - Video track 1: Main video (clips, stock footage, title cards)
+  - Video track 2: Text overlays (theory terms, names, dates)
+
+Tips:
+  - Keep music at ~15% volume when voice is playing
+  - Add 0.5 sec crossfade between every clip transition
+  - Use CapCut's "text" tool for theory term overlays
+  - Export at 1080p, 30fps
+
+
+STEP 4: FREE STOCK FOOTAGE SOURCES
+====================================
+  - Pexels.com/videos (100% free, no attribution needed)
+  - Pixabay.com/videos (same)
+  - Coverr.co (same)
+  - YouTube clips: screen-record using OBS (free) or Windows Game Bar (Win+G)
+
+
+STEP 5: EXPORT & SUBMIT
+=========================
+  - Export from CapCut as MP4, 1080p
+  - Total size should be ~500MB-1GB for 20 min
+  - Upload to Google Drive or submit directly
